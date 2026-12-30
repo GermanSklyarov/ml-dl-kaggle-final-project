@@ -1,0 +1,12 @@
+data:
+  train: data/house_prices/train.csv
+  test: data/house_prices/test.csv
+  sample_submission: data/house_prices/sample_submission.csv
+target: SalePrice
+task: regression
+metric: rmse_log_sale_price  # RMSE between ln(actual) and ln(predicted)
+seed: 42
+validation:
+  strategy: kfold
+  n_splits: 5
+  shuffle: true

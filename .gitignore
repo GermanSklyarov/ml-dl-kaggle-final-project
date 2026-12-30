@@ -1,0 +1,42 @@
+# Local environments and Python tooling
+.venv*/
+venv/
+env/
+.conda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+kaggle*.token
+access_token
+credentials*
+secrets.*
+
+# Competition downloads and local outputs
+/data/**/*
+!/data/**/
+!/data/**/.gitkeep
+*.csv
+*.zip
+/results/*
+!/results/.gitkeep
+/submissions/*
+!/submissions/.gitkeep
+catboost_info/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.cbm
+*.ubj
+*.model
+*.safetensors

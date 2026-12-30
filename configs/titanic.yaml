@@ -1,0 +1,12 @@
+data:
+  train: data/titanic/train.csv
+  test: data/titanic/test.csv
+  sample_submission: data/titanic/gender_submission.csv
+target: Survived
+task: binary_classification
+metric: accuracy
+seed: 42
+validation:
+  strategy: stratified_kfold
+  n_splits: 5
+  shuffle: true
