@@ -17,4 +17,4 @@ Work on both competitions one phase at a time. Stop after each phase for manual 
 | 10 | Results and error analysis | Compare scores and fold variability, then investigate recurring errors. |
 | 11 | Reproducibility and final review | Repeat selected runs in a fresh environment and explain choices, trade-offs and limitations. |
 
-**Current checkpoint:** Phase 0. Begin EDA only after explicit review.
+**Current checkpoint** — Phase 1.1 [Titanic EDA](notebooks/titanic/01_eda.ipynb) is implemented and awaiting manual review. Run the notebook, answer the review questions and complete the experiment table before moving on.
